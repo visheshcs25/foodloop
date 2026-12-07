@@ -2,7 +2,7 @@
 
 FoodLoop connects food donors with organizations that can distribute surplus food.
 
-Live demo: https://foodloop-drab.vercel.app/
+Live demo: -
 
 ## Database setup
 
